@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Fornax Project — Self-Hosted AI-Agent Tooling &amp; Kernel-Isolated Automation Bridges">
+  <defs>
+    <linearGradient id="bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f5"/>
+      <stop offset="60%" stop-color="#f4f1ea"/>
+      <stop offset="100%" stop-color="#edf5f3"/>
+    </linearGradient>
+    <linearGradient id="ember-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+    <linearGradient id="teal-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="278" rx="18" fill="url(#bg-l)" stroke="#d6d3cb" stroke-width="2"/>
+  <g opacity="0.12" stroke="#64748b" stroke-width="1">
+    <line x1="0" y1="56" x2="1200" y2="56"/>
+    <line x1="0" y1="112" x2="1200" y2="112"/>
+    <line x1="0" y1="168" x2="1200" y2="168"/>
+    <line x1="0" y1="224" x2="1200" y2="224"/>
+    <line x1="880" y1="0" x2="880" y2="280"/>
+    <line x1="980" y1="0" x2="980" y2="280"/>
+    <line x1="1080" y1="0" x2="1080" y2="280"/>
+  </g>
+  <g transform="translate(76, 76)">
+    <rect x="0" y="0" width="128" height="128" rx="28" fill="#14161b" stroke="#cbd5e1" stroke-width="2.5"/>
+    <path d="M64 20 L102 40 V86 L64 108 L26 86 V40 Z" fill="#0e1015" stroke="#334155" stroke-width="2.5"/>
+    <path d="M36 86 L64 32 L92 86 H77 L64 58 L51 86 Z" fill="url(#ember-l)"/>
+    <circle cx="64" cy="84" r="9" fill="url(#teal-l)"/>
+    <path d="M44 98 H84" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <text x="248" y="122" fill="#0f172a" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="50" font-weight="700" letter-spacing="-1.2">FORNAX PROJECT</text>
+  <text x="248" y="162" fill="#475569" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="400">Self-Hosted AI-Agent Tooling &amp; Kernel-Isolated Automation Bridges</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">
+    <rect x="248" y="186" width="194" height="30" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-opacity="0.5"/>
+    <text x="345" y="206" text-anchor="middle" fill="#c2410c">BUBBLEWRAP ISOLATION</text>
+    <rect x="454" y="186" width="156" height="30" rx="6" fill="#f0fdfa" stroke="#0d9488" stroke-opacity="0.55"/>
+    <text x="532" y="206" text-anchor="middle" fill="#0f766e">MULTI-HOST SSH</text>
+    <rect x="622" y="186" width="144" height="30" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+    <text x="694" y="206" text-anchor="middle" fill="#334155">AGPL-3.0-ONLY</text>
+  </g>
+</svg>
